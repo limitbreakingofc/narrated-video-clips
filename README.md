@@ -29,6 +29,10 @@ npx skills add <owner>/narrated-video-clips
 - `references/style-and-beats.md` — measured style sheet, 2–3 second
   beats with expression and camera, word-level sync, cheap draft,
   critique rounds, capturing corrections into the project.
+- `references/story-cast-archive.md` — per-story cast archive in the
+  story's own repository: sheets, approved reference stills, voice,
+  settings, load-before-generating rule, approved versioned changes,
+  and the public-repository privacy warning.
 - `scripts/slice_script.py` — slice a script into 10-second narration
   chunks (Python 3, stdlib only).
 - `tests/` — unit tests for the slicer.

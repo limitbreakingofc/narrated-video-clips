@@ -15,9 +15,17 @@ requests, part by part, without promising more than the limit allows.
 
 ## Workflow
 
-1. **Confirm the script.** Use the script the user gave or approved. Do not
-   rewrite it while slicing. If there is no script yet, write or ask for one
-   first; this skill starts after the words are settled.
+1. **Load the story cast archive, then confirm the script.** When the
+   story already exists, open its cast archive first: continuity card,
+   character and narrator sheets, approved reference stills, style
+   sheet, and the last scene lines. Characters created in a story
+   stay the same from start to finish, across parts and sessions;
+   never regenerate one from memory. If the archive is missing or
+   contradicts the script, stop and say so. Then use the script the
+   user gave or approved. Do not rewrite it while slicing. If there
+   is no script yet, write or ask for one first; this skill starts
+   after the words are settled. See
+   [references/story-cast-archive.md](references/story-cast-archive.md).
 2. **Slice by narration, not by paragraph.** Split the script into chunks
    that fit about 10 seconds of spoken narration each (roughly 20 to 28
    words in Portuguese or English, fewer when the scene is dense). Cut at a
@@ -97,6 +105,15 @@ requests, part by part, without promising more than the limit allows.
   joined film together in one project folder so a failed or disliked
   chunk can be regenerated and re-stitched without redoing the whole
   film, and a longer piece resumes from the last finished part.
+- **Archive the cast with the story, not with the skill.** Sheets,
+  approved reference stills, expressions, voice, settings, and the
+  continuity card live in the story's own repository or project
+  folder, versioned, changed only with approval. A new character is
+  archived before their first clip. Warn before any public push: a
+  public repository exposes the cast for anyone to reuse, so a
+  personal story defaults to a private repository or local archive,
+  and publishing the skill never counts as approval to publish a
+  cast.
 - **Ask at gates, not everywhere.** Interrupt only where a wrong choice
   costs a render: script, style, voice, proof, paid generation, final
   cut. Show something concrete at each gate.
