@@ -26,6 +26,9 @@ npx skills add <owner>/narrated-video-clips
 - `references/characters-and-voice.md` — character and narrator
   sheets, continuity card, reference material, scene-by-scene
   coherence check, honest limits of generated identity.
+- `references/style-and-beats.md` — measured style sheet, 2–3 second
+  beats with expression and camera, word-level sync, cheap draft,
+  critique rounds, capturing corrections into the project.
 - `scripts/slice_script.py` — slice a script into 10-second narration
   chunks (Python 3, stdlib only).
 - `tests/` — unit tests for the slicer.

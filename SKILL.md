@@ -39,9 +39,16 @@ requests, part by part, without promising more than the limit allows.
    seen, camera or movement, and sound cue. The image must show what
    the sentence says while it is said. When the look is new or
    uncertain, prove it first with stills or a short preview and get
-   approval at that gate before spending generation. See
-   [references/characters-and-voice.md](references/characters-and-voice.md)
-   and [references/production-gates.md](references/production-gates.md).
+   approval at that gate before spending generation. Measure the
+   style instead of only naming it (palette, line, light, camera,
+   cut rhythm), break each chunk into beats of about 2 to 3 seconds
+   with expression and camera per beat, and bind each beat to the
+   spoken word that names it. Learn from a reference style with
+   original characters and settings; never reuse another channel's
+   assets. See
+   [references/characters-and-voice.md](references/characters-and-voice.md),
+   [references/production-gates.md](references/production-gates.md),
+   and [references/style-and-beats.md](references/style-and-beats.md).
 4. **Declare cost and assets first.** Say what generation will spend
    (requests, credits, time) before spending it, and wait for approval
    when it is paid or scarce. Prefer user-supplied or clearly licensed
@@ -93,6 +100,10 @@ requests, part by part, without promising more than the limit allows.
 - **Ask at gates, not everywhere.** Interrupt only where a wrong choice
   costs a render: script, style, voice, proof, paid generation, final
   cut. Show something concrete at each gate.
+- **Critique in at most two rounds.** Prove cheap, fix the worst
+  defect first, and let a reviewer who did not make the piece check
+  identity and rhythm before full generation. Write every user
+  correction back into the project sheets so it is never given twice.
 
 ## Scripts
 
