@@ -49,9 +49,18 @@ requests, part by part, without promising more than the limit allows.
    uncertain, prove it first with stills or a short preview and get
    approval at that gate before spending generation. Measure the
    style instead of only naming it (palette, line, light, camera,
-   cut rhythm), break each chunk into beats of about 2 to 3 seconds
-   with expression and camera per beat, and bind each beat to the
-   spoken word that names it. Learn from a reference style with
+   transition rhythm), break each chunk into beats of about 2 to 3
+   seconds with expression and camera per beat, and bind each beat
+   to the spoken word that names it. Camera is fluid and continuous:
+   one motivated movement carries through beats and across chunk
+   joins (approach, orbit, follow, reveal), with a named start and
+   end framing per beat, the end of one beat becoming the start of
+   the next. Generic cuts are forbidden: no hard cut, jump, or new
+   angle inserted just to fill time or mark a new clip. When the
+   scene must change, use a smooth animated transition carried by
+   the camera movement, the action, or the sound, and score it: the
+   music beat lands on the action and rises with the tension, it
+   does not sit under the scene as decoration. Learn from a reference style with
    original characters and settings; never reuse another channel's
    assets. See
    [references/characters-and-voice.md](references/characters-and-voice.md),
@@ -89,6 +98,24 @@ requests, part by part, without promising more than the limit allows.
 
 ## Rules
 
+- **A scene is a scene, not the whole story.** When the user is
+  building a story scene by scene, direct only the scene given:
+  it does not need to tell everything in 30 seconds, close an arc,
+  or invent an ending, prophecy, or payoff the user has not given.
+  End open, at the point the user stopped, and wait for how it
+  continues. Compressing a whole story into the first scene is a
+  defect, not efficiency.
+- **Thinking is thinking, not dreaming.** A character thinking
+  about something (a war, a loss, a decision) stays awake and
+  present in the scene: the thought shows in face, posture, gaze,
+  and what the narration says he is turning over. Do not convert
+  thought into a dream, vision, flashback, or blurred montage
+  unless the user asks for one.
+- **Fluid continuous camera, no generic cuts.** One motivated
+  camera movement carries the scene; transitions are smooth and
+  animated, carried by movement, action, or sound, with the score
+  beating with the action and rising in tension. A cut that could
+  belong to any video belongs in none.
 - **Narration is verbatim.** The voice speaks the script chunk exactly.
   Do not let the generator paraphrase, summarize, or add lines.
 - **One voice, one cast.** Same narrator description and same character

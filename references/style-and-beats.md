@@ -12,8 +12,9 @@ characters, frames, audio, or assets. Original cast, original story.
   color the background and the main character must never become.
 - Line and shading: outline weight, flat or shaded, light direction.
 - Camera: usual distance, angle, and how much it moves per scene.
-- Cut rhythm: typical shot length and where cuts land (on a word,
-  on a reaction, on a reveal).
+- Transition rhythm: how the camera carries from beat to beat and
+  where the music lands (on a word, on a reaction, on a reveal).
+  Generic cuts are forbidden; see below.
 
 When the user supplies reference videos or frames they have the
 right to use, extract stills and describe the style in numbers and
@@ -37,10 +38,39 @@ story actually uses. Name the transition between expressions
 (snap, ease, bounce) the same way in every prompt, so faces change
 the same way in every clip instead of morphing differently.
 
-Camera movement is continuous and motivated: approach, follow, or
-reveal, with a start and end framing per beat. A camera that
-restarts every clip makes the film feel stitched even when the
-character matches.
+Camera movement is fluid, continuous, and motivated: one movement
+(approach, orbit, follow, reveal) carries through beats and across
+clip joins, with a start and end framing per beat, the end of one
+beat becoming the start of the next. A camera that restarts every
+clip makes the film feel stitched even when the character matches.
+
+Generic cuts are forbidden: no hard cut, jump cut, or new angle
+inserted just to fill time, mark a new clip, or look cinematic. A
+cut that could belong to any video belongs in none. When the scene
+must change, the change rides a smooth animated transition carried
+by the camera movement itself, by the action crossing the frame, or
+by sound bridging the join. Score the transition: the music beat
+lands on the action it accompanies and rises with the tension of
+the scene, instead of sitting under it as decoration. Silence is
+also a beat: a held moment with only the place's own sound, camera
+still approaching, is direction, not dead time.
+
+## Direct the scene given, nothing more
+
+When a story is built scene by scene with the user, a scene is
+only that scene. It does not need to tell the whole story in 30
+seconds, close an arc, or invent an ending, prophecy, or payoff
+the user has not given. End open, where the user stopped, and wait
+for how it continues. The story is built over scenes; compressing
+it into the first one steals the user's next scenes.
+
+Thinking is thinking, not dreaming. A character thinking about
+something stays awake and present: the thought shows in face,
+posture, gaze, hands, and in what the narration says he is turning
+over. Do not convert thought into a dream, vision, flashback, or
+blurred montage unless the user asks for one. If war is on his
+mind, he is thinking about the war in the place where he sits; the
+camera stays with him.
 
 ## Sync to the spoken word
 

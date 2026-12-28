@@ -34,7 +34,7 @@ or project folder, separate from the skill repository:
       sheet.md             place, light, palette, recurring props
       reference.png        approved still of the setting
   style/
-    style-sheet.md         palette, line, light, camera, cut rhythm
+    style-sheet.md         palette, line, light, camera, transition rhythm
     proof.png              approved style proof frame
   scenes/
     part-01-scenes.md      one line per chunk: narration, image,
